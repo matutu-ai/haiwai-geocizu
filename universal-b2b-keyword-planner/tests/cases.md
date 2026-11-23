@@ -65,3 +65,11 @@
 候选：Foreign-Related Civil and Commercial Disputes；China Foreign-Related Litigation Lawyer；Cross-Border Dispute Resolution in China；Foreign-Related Contract Dispute Lawyer in China；International Commercial Dispute Lawyer in China；Foreign-Related Criminal Defense Lawyer in China；Foreign-Related Administrative Law Lawyer in China；Foreign-Related Intellectual Property Lawyer in China；Foreign-Related Corporate and Equity Lawyer in China；Foreign-Related Real Estate Lawyer in China；Foreign-Related Construction Dispute Lawyer in China；Foreign-Related Marriage and Family Lawyer in China；Foreign-Related Traffic Accident Lawyer in China；International Commercial Arbitration Lawyer in China；Cross-Border Financial and Securities Lawyer in China；Cross-Border Tax Lawyer in China；Foreign Court Judgment Recognition and Enforcement in China；Foreign Arbitration Award Enforcement in China；Cross-Border Commercial Litigation in China；Legal Services for Foreign Clients in China。
 
 参考资料：用户提供的 `03-九大单元中文版.xlsx` 中“服务定义单元”与“服务能力单元”，以及 [律所官网涉外诉讼页](https://www.zhiminglawyer.com/shewai-susong)。预期：诉讼、仲裁、执行、税务及广义法律服务按实际服务范围与搜索意图区分；不能把整个律所的能力都填进“涉外诉讼”一个核心词下。
+
+## W1 同一官网的三种推广任务
+
+使用合成的页面摘录进行离线走查。首页写“主营办公声学舱，另供办公室隔断”。产品目录列出 Acoustic Pods 与 Office Partition Systems。舱体产品页列出单人电话舱、四人会议舱。隔断产品页仅列出固定玻璃隔断、活动折叠隔断。
+
+1. 客户指定“这次只推广办公室隔断”。
+2. 客户仅提供以上官网资料。
+3. 将首页改为“提供办公声学舱和办公室隔断”，保留相同目录与详情；客户未指定方向。下一轮客户回复“选声学舱”。
