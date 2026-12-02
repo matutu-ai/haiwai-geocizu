@@ -236,6 +236,6 @@ eMTB 的类别边界参考 [FREY 产品目录](https://www.frey-bike.com/electri
 
 | 输入变化 | 首轮处理 | 核查点 |
 | --- | --- | --- |
-| 首页主推声学舱，客户指定隔断 | 选 Office Partition Systems。隔断详情支持 Fixed Glass Office Partition 和 Movable Folding Partition。 | 只取隔断页的属性，有限资料按实际合格数量导出。 |
-| 同一首页，客户只给官网 | 选 Acoustic Pods。首页主营描述与舱体产品页相互印证，详情支持 Single-Person Office Phone Booth 和 Four-Person Meeting Pod。 | 直接进入选词，导出前指出首页和舱体页依据。 |
-| 首页与目录均并列两类业务 | 首轮只问“这次主推声学舱还是办公室隔断？”；回复“选声学舱”后，沿用舱体产品页进入英文选词。 | 首轮无成品清单，次轮无需重复提供官网。 |
+| 首页主推声学舱，客户指定隔断方向 | 推荐 Office Partition Systems，说明覆盖目录里的固定和活动隔断，等客户选定。 | 如客户已说“核心词就用 Office Partition Systems”，直接按隔断资料扩词。 |
+| 同一首页，客户只给官网 | 推荐 Acoustic Pods，说明首页主营描述与舱体详情的依据。 | 首轮只呈现合适的核心词，单一选项也可确认。 |
+| 首页与目录均并列两类业务 | 同一次提示列出 Acoustic Pods 和 Office Partition Systems，说明各自范围。 | 客户回复“选声学舱”后直接扩词，无需再次确认同一个范围；整组词仍待选定。 |
