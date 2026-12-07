@@ -1,5 +1,45 @@
 # V2.0 一个核心词＋20个细分词验收结果
 
+本轮用 `python3 universal-b2b-keyword-planner/scripts/check_export.py universal-b2b-keyword-planner/tests/results.md` 复核本页 9 组导出。五个原行业的 20 词清单、一个修订清单和三个工业设备清单均通过数量与格式检查。另测四种变体：19 行配 20 词标题被拒，标题改 19 后通过，重复行及半角分隔符各自被拒。语义范围采用下述资料走查。
+
+## T1–T3 工业设备范围走查
+
+以下按三份独立合成输入走查。英文均为国际英语候选，尚未验证目标市场。每组只列可从该份简报区分出的采购需求。
+
+**T1 单机。** 依据是机型与假捻器选配。把系统推荐留在块外，待确认客户是否负责整线联调。
+
+```text
+核心词
+False Twist Texturing Machine｜假捻加弹机
+3个细分词
+Polyester Yarn Texturing Machine｜涤纶长丝加弹机
+Nylon Yarn Texturing Machine｜尼龙长丝加弹机
+Friction Disc Texturing Machine｜摩擦盘式加弹机
+```
+
+**T2 单工序产线。** 买家采购的是从 POY 到 DTY 的完整加弹工序，涤纶与尼龙线可分别询价。
+
+```text
+核心词
+Yarn Texturing Line｜纱线加弹生产线
+3个细分词
+POY to DTY Production Line｜预取向丝到拉伸变形丝生产线
+Polyester Yarn Texturing Line｜涤纶长丝加弹生产线
+Nylon Yarn Texturing Line｜尼龙长丝加弹生产线
+```
+
+**T3 跨工序集成。** 此时可采纳运营建议。先列整线，再列已交付子系统与独立升级业务。织造、染色、非织造缺少供货依据，排除。
+
+```text
+核心词
+Textile Machinery System｜纺织机械系统
+4个细分词
+Integrated Spinning and Texturing Line｜纺丝加弹一体化生产线
+Melt Spinning System｜熔体纺丝系统
+Yarn Texturing System｜纱线加弹系统
+Control System Upgrade for Spinning and Texturing Lines｜纺丝加弹生产线控制系统升级
+```
+
 以下五个输入均为[合成测试资料](cases.md)，只测试选词逻辑和导出格式；国际英语词形尚未做目标国家市场验证。
 
 ## F1 便携迷你风扇
