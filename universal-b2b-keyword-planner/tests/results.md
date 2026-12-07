@@ -1,6 +1,71 @@
 # V2.0 一个核心词＋20个细分词验收结果
 
-本轮用 `python3 universal-b2b-keyword-planner/scripts/check_export.py universal-b2b-keyword-planner/tests/results.md` 复核本页 9 组导出。五个原行业的 20 词清单、一个修订清单和三个工业设备清单均通过数量与格式检查。另测四种变体：19 行配 20 词标题被拒，标题改 19 后通过，重复行及半角分隔符各自被拒。语义范围采用下述资料走查。
+用 `python3 universal-b2b-keyword-planner/scripts/check_export.py universal-b2b-keyword-planner/tests/results.md` 可复核本页 13 组导出的数量与格式。语义范围按各组合成资料走查。另测四种变体：19 行配 20 词标题被拒，标题改 19 后通过，重复行及半角分隔符各自被拒。
+
+## X1–X4 跨行业选词
+
+**X1 材料供货。** 前三种询价分别要片材、卷材和带胶片材，目录中的加工服务留给下一个推广方向。以下四组均为英文候选，市场用语待验证。
+
+```text
+核心词
+Closed-Cell Polyethylene Foam｜闭孔聚乙烯泡棉
+3个细分词
+Closed-Cell Polyethylene Foam Sheets｜闭孔聚乙烯泡棉片材
+Closed-Cell Polyethylene Foam Rolls｜闭孔聚乙烯泡棉卷材
+Adhesive-Backed Polyethylene Foam Sheets｜背胶聚乙烯泡棉片材
+```
+
+**X2 来料加工。** 客户调整主推方向后，把核心词和细分词一起换成买家可委托的加工事项。
+
+```text
+核心词
+Custom Foam Die Cutting｜泡棉定制模切
+3个细分词
+Polyethylene Foam Die Cutting｜聚乙烯泡棉模切
+EVA Foam Die Cutting｜EVA 泡棉模切
+Custom Die-Cut Adhesive Foam Gaskets｜定制模切背胶泡棉垫片
+```
+
+**X3 海运货代。** 目的地和运输方向决定报价，所以保留地名。客户查货入口仅支持这项服务，无法据此推断软件销售或反向航线。
+
+```text
+核心词
+Ocean Freight Forwarding from China to the US｜中国至美国海运货代服务
+3个细分词
+FCL Shipping from China to the US｜中国至美国整箱海运
+LCL Shipping from China to the US｜中国至美国拼箱海运
+Door-to-Door Ocean Freight from China to the US｜中国至美国门到门海运
+```
+
+**X4 货代软件。** 买家是货代企业。先列运输业务版本，再列有明确功能或集成依据的选型词。两国使用同一份英文清单，地名对该软件的交付内容没有影响。
+
+```text
+核心词
+Freight Forwarding Software｜货代软件
+20个细分词
+Air Freight Forwarding Software｜空运货代软件
+Ocean Freight Forwarding Software｜海运货代软件
+Road Freight Forwarding Software｜公路货代软件
+Multimodal Freight Software｜多式联运货运软件
+Freight Quoting Software｜货运报价软件
+Freight Rate Management Software｜货运运价管理软件
+Freight Booking Software｜货运订舱软件
+Shipment Tracking Software for Freight Forwarders｜货代货物跟踪软件
+Job Costing Software for Freight Forwarders｜货代单票成本核算软件
+Freight Forwarder Billing Software｜货代开票软件
+Reporting Software for Freight Forwarders｜货代业务报表软件
+Freight Forwarder Customer Portal｜货代客户门户
+Bill of Lading Software｜提单制作软件
+Air Waybill Software｜空运单制作软件
+Freight Consolidation Software｜货运拼货管理软件
+Agent Settlement Software for Freight Forwarders｜货代代理结算软件
+Multi-Branch Freight Forwarding Software｜多分支机构货代软件
+Freight Forwarding Software with Accounting Integration｜可对接会计系统的货代软件
+Freight Forwarding Software with API Access｜提供 API 接入的货代软件
+White-Label Customer Portal for Freight Forwarders｜货代白标客户门户
+```
+
+若只给出“做物流”，可问“您这次希望客户找您订运输服务、租仓，还是购买软件或设备？”核心词获得单独认可后仍交付词组供选择；客户确认整组或子集后再进入画像。
 
 ## T1–T3 工业设备范围走查
 
