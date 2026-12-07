@@ -239,3 +239,24 @@ eMTB 的类别边界参考 [FREY 产品目录](https://www.frey-bike.com/electri
 | 首页主推声学舱，客户指定隔断 | 首轮给 Office Partition Systems 及已有依据的固定玻璃隔断、活动折叠隔断细分词。 | 缺少型号时按有效数量交付。 |
 | 同一首页，客户只给官网 | 首轮给 Acoustic Pods 及已有依据的单人电话舱、四人会议舱细分词。 | 核心词建议和细分词同轮出现，提示选择位于词组之后。 |
 | 首页与目录均并列两类业务 | 说明暂定方向，首轮给该方向词组，另一方向作为备选。 | 客户改选时交付对应词组；只有明确采用整组或子集才生成画像。 |
+
+## R1 多轮修订走查（合成资料）
+
+首轮核心词为 Automatic Case Sealers，自动线有依据的词包括 Random Case Sealers。增加半自动线后，建议核心词改为 Case Sealers。以下是按当前资料能区分的五个需求，行序用于下一轮解释。
+
+```text
+核心词
+
+Case Sealers｜封箱机
+
+5个细分词
+
+Automatic Case Sealers｜自动封箱机
+Random Case Sealers｜随机箱型封箱机
+Semi-Automatic Case Sealers｜半自动封箱机
+Semi-Automatic Side-Belt Case Sealers｜侧带驱动半自动封箱机
+Tape Case Sealers｜胶带封箱机
+```
+
+- 问“哪些属于半自动？”时，细分词第 3、4 项专指半自动，第 5 项为两条线共用。第 2 项归属来自客户 A 系列配置。保持上一版词序，仍在词表阶段。
+- 客户明确选定第 3、4 项后，画像范围限于半自动封箱机及其侧带驱动机型，自动线的随机箱型适配能力仅属于 A 系列。
